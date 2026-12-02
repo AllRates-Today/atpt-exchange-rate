@@ -32,51 +32,51 @@ The image is rendered live from the keyless endpoint, so it follows the tax auth
 
 <!-- daily-table:start -->
 <details>
-<summary>Table as text: published 2026-11-01 by Autoridade Tributária e Aduaneira — 41 rates. Updated 2026-11-25.</summary>
+<summary>Table as text: published 2026-12-01 by Autoridade Tributária e Aduaneira — 41 rates. Updated 2026-12-02.</summary>
 
 | Base | Quote | Type | Rate |
 | --- | --- | --- | ---: |
-| EUR | AED | monthly | 4.1261 |
-| EUR | AUD | monthly | 1.5971 |
-| EUR | BRL | monthly | 5.6432 |
-| EUR | BYN | monthly | 3.3217 |
-| EUR | CAD | monthly | 1.5779 |
-| EUR | CHF | monthly | 0.9256 |
-| EUR | CNY | monthly | 7.4999 |
+| EUR | AED | monthly | 4.0283 |
+| EUR | AUD | monthly | 1.6294 |
+| EUR | BRL | monthly | 6.3818 |
+| EUR | BYN | monthly | 3.2888 |
+| EUR | CAD | monthly | 1.569 |
+| EUR | CHF | monthly | 0.9243 |
+| EUR | CNY | monthly | 7.3126 |
 | EUR | CVE | monthly | 110.265 |
-| EUR | CZK | monthly | 24.262 |
-| EUR | DKK | monthly | 7.4746 |
-| EUR | GBP | monthly | 0.83825 |
-| EUR | HKD | monthly | 8.8155 |
-| EUR | HUF | monthly | 365 |
-| EUR | IDR | monthly | 20269.17 |
-| EUR | ILS | monthly | 3.4726 |
-| EUR | INR | monthly | 106.1265 |
-| EUR | ISK | monthly | 136.2 |
-| EUR | JPY | monthly | 177.36 |
-| EUR | KRW | monthly | 1489.15 |
-| EUR | MAD | monthly | 10.991 |
-| EUR | MOP | monthly | 9.08 |
-| EUR | MXN | monthly | 20.7632 |
-| EUR | MYR | monthly | 4.5843 |
-| EUR | NOK | monthly | 10.512 |
-| EUR | NPR | monthly | 169.7907 |
-| EUR | NZD | monthly | 1.9735 |
-| EUR | PHP | monthly | 71.121 |
-| EUR | PKR | monthly | 310.6201 |
-| EUR | PLN | monthly | 4.3635 |
-| EUR | RON | monthly | 5.3365 |
-| EUR | RUB | monthly | 92.056962 |
-| EUR | SEK | monthly | 11.0975 |
-| EUR | SGD | monthly | 1.4348 |
-| EUR | THB | monthly | 37.718 |
-| EUR | TND | monthly | 3.3471 |
-| EUR | TRY | monthly | 55.7233 |
-| EUR | TWD | monthly | 36.388 |
-| EUR | USD | monthly | 1.1234 |
-| EUR | VES | monthly | 991.4429 |
+| EUR | CZK | monthly | 24.386 |
+| EUR | DKK | monthly | 7.4744 |
+| EUR | GBP | monthly | 0.8329 |
+| EUR | HKD | monthly | 8.6063 |
+| EUR | HUF | monthly | 368.4 |
+| EUR | IDR | monthly | 20020.71 |
+| EUR | ILS | monthly | 3.5798 |
+| EUR | INR | monthly | 102.4905 |
+| EUR | ISK | monthly | 137 |
+| EUR | JPY | monthly | 174.85 |
+| EUR | KRW | monthly | 1461.3 |
+| EUR | MAD | monthly | 10.9316 |
+| EUR | MOP | monthly | 8.8645 |
+| EUR | MXN | monthly | 20.3738 |
+| EUR | MYR | monthly | 4.5144 |
+| EUR | NOK | monthly | 10.6045 |
+| EUR | NPR | monthly | 163.9716 |
+| EUR | NZD | monthly | 1.9951 |
+| EUR | PHP | monthly | 69.832 |
+| EUR | PKR | monthly | 302.991 |
+| EUR | PLN | monthly | 4.4118 |
+| EUR | RON | monthly | 5.3467 |
+| EUR | RUB | monthly | 90.036735 |
+| EUR | SEK | monthly | 11.143 |
+| EUR | SGD | monthly | 1.4144 |
+| EUR | THB | monthly | 37.264 |
+| EUR | TND | monthly | 3.3304 |
+| EUR | TRY | monthly | 55.3197 |
+| EUR | TWD | monthly | 36.1198 |
+| EUR | USD | monthly | 1.0968 |
+| EUR | VES | monthly | 1004.0992 |
 | EUR | XOF | monthly | 655.957 |
-| EUR | ZAR | monthly | 18.393 |
+| EUR | ZAR | monthly | 18.8897 |
 
 </details>
 
