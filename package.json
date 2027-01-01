@@ -1,6 +1,6 @@
 {
   "name": "atpt-exchange-rate",
-  "version": "1.3.34",
+  "version": "1.3.35",
   "description": "Official Autoridade Tributária e Aduaneira (Portugal) monthly exchange rates — 42 currencies vs EUR, history since 2021. Zero-dependency Node.js/TypeScript client.",
   "keywords": [
     "atpt",
